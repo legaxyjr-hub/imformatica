@@ -28,7 +28,7 @@ class player{
 
 class game{
     public player $p;
-    public bool $exit
+    public bool $exit;
 
     function __construct($n, $p){
         $this->p = new player($n,$p);
@@ -51,7 +51,7 @@ class game{
     }
 
     function controller(){
-        $input = chr($this->ffi->getch())
+        $input = chr($this->ffi->getch());
         $input = trim(fgets(STDIN));
         if($input == "D" || $input == "d"){
         }
@@ -64,10 +64,10 @@ class game{
 }
 
 // salva le impostazioni attuali del terminale
-$sstyMode = shel_exec('stty -g');
+//$sstyMode = shel_exec('stty -g');
 
 //disabilita la maodalità canonica (non aspetta invio) e l'echo al schermo
 
-$g = new game("Mario",0);
+//$g = new game("Mario",0);
 
 ?>
